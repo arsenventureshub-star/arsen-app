@@ -1,0 +1,17 @@
+flutter_launcher_icons:
+  image_path: "assets/logo/Fantansia.png"
+  image_path_android: "assets/logo/Fantansia.png"
+  image_path_ios: "assets/logo/Fantansia.png"
+  
+  android:
+    notification_icon: "notification_icon"
+    notification_icon_color: "#E91E63"
+    image_path: "assets/logo/app_icon.png"
+    # Adaptive icon (Android 8.0+)
+    adaptive_icon_background: "#ffffff"
+    adaptive_icon_foreground: "assets/logo/app_icon_foreground.png"
+    
+  ios:
+    image_path: "assets/logo/app_icon.png"
+    # Generate all required sizes automatically
+    generate: true

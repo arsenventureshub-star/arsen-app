@@ -1,0 +1,17 @@
+# Dependencies
+backend/node_modules/
+flutter/.dart_tool/
+flutter/build/
+flutter/.flutter-plugins
+flutter/.flutter-plugins-dependencies
+
+# Local environment
+backend/.env
+backend/*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# App output
+app-debug.apk

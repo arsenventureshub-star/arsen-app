@@ -15,3 +15,9 @@ Thumbs.db
 
 # App output
 app-debug.apk
+
+# Gradle and wrapper output
+gradle-8.3/
+android/gradle/wrapper/gradle-wrapper.jar
+wrapper-inspect/
+

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Fantansia"
+        android:textSize="28sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btn_sign_in"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sign in / Register"
+        android:layout_marginTop="24dp" />
+
+    <Button
+        android:id="@+id/btn_profile"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Edit Profile"
+        android:layout_marginTop="12dp" />
+
+    <Button
+        android:id="@+id/btn_guest"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Continue as Guest"
+        android:layout_marginTop="12dp" />
+
+    <Button
+        android:id="@+id/btn_location_tracing"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Location Tracing"
+        android:layout_marginTop="12dp" />
+
+    <Button
+        android:id="@+id/btn_matches"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Browse Matches"
+        android:layout_marginTop="12dp" />
+
+</LinearLayout>

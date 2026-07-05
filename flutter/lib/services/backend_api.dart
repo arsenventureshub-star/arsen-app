@@ -7,7 +7,10 @@ import '../models/message.dart';
 import '../models/report.dart';
 
 class BackendApi {
-  static const String baseUrl = 'https://arsen-app-backend.onrender.com/api';
+  static const String defaultBaseUrl =
+      'https://arsen-app-backend.onrender.com/api';
+  static const String baseUrl =
+      String.fromEnvironment('API_BASE_URL', defaultValue: defaultBaseUrl);
   static const String _tokenKey = 'auth_token';
   static const int maxRetries = 2;
   static const Duration retryDelay = Duration(milliseconds: 500);

@@ -1,0 +1,30 @@
+services:
+  - type: web
+    name: arsen-app-backend
+    env: node
+    root: backend
+    region: oregon
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ADMIN_TOKEN
+        generateValue: true
+      - key: BCRYPT_SALT_ROUNDS
+        value: 10
+      - key: CORS_ORIGIN
+        value: '*'
+      - key: DATABASE_URL
+        fromDatabase: arsen-app-db
+
+databases:
+  - name: arsen-app-db
+    engine: postgresql
+    databaseName: arsen_app
+    region: oregon
+    plan: free
+    postgresVersion: 15
